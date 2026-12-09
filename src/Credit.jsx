@@ -9,15 +9,17 @@ export default function Credit() {
       target="_blank"
       rel="noreferrer"
       aria-label={`Photography by ${PHOTOGRAPHER_HANDLE} on Instagram`}
-      style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: 'inherit', textDecoration: 'none', borderBottom: 'none', textTransform: 'none', letterSpacing: '.12em' }}
+      style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 9, color: 'inherit', textDecoration: 'none', borderBottom: 'none', textTransform: 'none', letterSpacing: '.12em' }}
     >
       <span style={{ textTransform: 'uppercase', letterSpacing: '.28em' }}>Photography by</span>
+      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7, fontSize: 13 }}>
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="3" width="18" height="18" rx="5" />
         <circle cx="12" cy="12" r="4" />
         <circle cx="17.3" cy="6.7" r="0.6" fill="currentColor" />
       </svg>
       <span>@{PHOTOGRAPHER_HANDLE}</span>
+      </span>
     </a>
   )
 }
