@@ -23,14 +23,14 @@ let d = '3193076b-c594-45af-abee-50ac80c75c1d',
     bride: `${h}/bride.webp`,
     couple: `${h}/couple.webp`,
   },
-  f = '2026-12-14T19:00:00+05:30',
+  f = '2026-12-14T10:00:00+05:30',
   m = Date.parse(f),
   g = {
     title: 'Engagement — Supriya & Sanjeev',
     start: new Date(f),
-    end: new Date('2026-12-14T21:00:00+05:30'),
+    end: new Date('2026-12-14T12:00:00+05:30'),
     location: 'Rampur (V), Kotapally (Mdl), Mancherial District, Telangana',
-    details: 'The engagement of Supriya & Sanjeev.',
+    details: 'The engagement of Supriya & Sanjeev. Muhurtham at 10:00 AM.',
     uid: `${d}-main@zetron.tech`,
   },
   u = '#4a3a2e',
@@ -1244,7 +1244,7 @@ function as({ onReveal: a }) {
     role: 'button',
     tabIndex: 0,
     'aria-label': o
-      ? 'Monday, 14 December 2026 at 7:00 PM'
+      ? 'Monday, 14 December 2026, Muhurtham at 10:00 AM'
       : 'Scratch the gold to reveal the date — or press Enter',
     onKeyDown: (a) => {
       o || ('Enter' !== a.key && ' ' !== a.key) || (a.preventDefault(), m())
@@ -1279,8 +1279,9 @@ function as({ onReveal: a }) {
               color: u,
               margin: `${w(0.4)} 0 0`,
             },
-            children: '7:00 PM',
+            children: '10:00 AM',
           }),
+          (0, n.jsx)('p', { style: { ...S(2.8, 0.42, y), marginTop: w(0.6) }, children: 'Muhurtham' }),
         ],
       }),
       (0, n.jsx)('canvas', {
