@@ -19,6 +19,9 @@ let d = '3193076b-c594-45af-abee-50ac80c75c1d',
     foil: `${h}/foil.webp`,
     floral: `${h}/floral.webp`,
     temple: `${h}/temple.webp`,
+    groom: `${h}/groom.webp`,
+    bride: `${h}/bride.webp`,
+    couple: `${h}/couple.webp`,
   },
   f = '2026-12-14T19:00:00+05:30',
   m = Date.parse(f),
@@ -1440,6 +1443,42 @@ function al() {
     ),
   })
 }
+
+function PH({ src: a, pos: e, w: t, h: i, delay: r, radius: o, inner: i2, caption: l }) {
+  return (0, n.jsxs)('div', {
+    className: 'aa-r',
+    style: { ...$(r), width: w(t), textAlign: 'center' },
+    children: [
+      (0, n.jsx)('div', {
+        style: {
+          padding: w(1.1),
+          borderRadius: o,
+          background: 'rgba(250,244,235,.78)',
+          border: '1px solid rgba(160,124,69,.65)',
+          boxShadow: '0 10px 26px rgba(120,90,50,.22)',
+        },
+        children: (0, n.jsx)('img', {
+          src: a,
+          alt: l || '',
+          draggable: !1,
+          style: {
+            display: 'block',
+            width: '100%',
+            height: w(i),
+            objectFit: 'cover',
+            objectPosition: e,
+            borderRadius: i2,
+          },
+        }),
+      }),
+      l &&
+        (0, n.jsx)('p', {
+          style: { fontFamily: k, fontSize: w(5.6), color: b, margin: `${w(1.2)} 0 0`, lineHeight: 1.1 },
+          children: l,
+        }),
+    ],
+  })
+}
 function ah({ delay: a }) {
   return (0, n.jsxs)('svg', {
     viewBox: '0 0 200 34',
@@ -1736,6 +1775,31 @@ export default function () {
                     delay: 4.5,
                     style: { marginTop: w(0.8) },
                     children: 'Engagement',
+                  }),
+                ],
+              }),
+            }),
+            (0, n.jsx)(q, {
+              id: 'aa-photos',
+              art: p.floral,
+              label: 'The couple',
+              children: (0, n.jsxs)(J, {
+                top: 13,
+                bottom: 9,
+                wash: !0,
+                children: [
+                  (0, n.jsx)(B, { size: 3, track: 0.5, delay: 0.1, children: 'The Couple' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.4 }),
+                  (0, n.jsxs)('div', {
+                    style: { display: 'flex', justifyContent: 'center', gap: w(5), marginTop: w(2.4) },
+                    children: [
+                      (0, n.jsx)(PH, { src: p.bride, pos: 'center 14%', w: 36, h: 46, delay: 0.7, radius: `${w(18)} ${w(18)} ${w(1.6)} ${w(1.6)}`, inner: `${w(16.9)} ${w(16.9)} ${w(0.5)} ${w(0.5)}`, caption: 'Supriya' }),
+                      (0, n.jsx)(PH, { src: p.groom, pos: 'center 24%', w: 36, h: 46, delay: 1.2, radius: `${w(18)} ${w(18)} ${w(1.6)} ${w(1.6)}`, inner: `${w(16.9)} ${w(16.9)} ${w(0.5)} ${w(0.5)}`, caption: 'Sanjeev' }),
+                    ],
+                  }),
+                  (0, n.jsx)('div', {
+                    style: { marginTop: w(3.4) },
+                    children: (0, n.jsx)(PH, { src: p.couple, pos: 'center 28%', w: 62, h: 46, delay: 1.8, radius: w(2.2), inner: w(1.1) }),
                   }),
                 ],
               }),
