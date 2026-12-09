@@ -30,7 +30,7 @@ let d = '3193076b-c594-45af-abee-50ac80c75c1d',
     start: new Date(f),
     end: new Date('2026-12-14T21:00:00+05:30'),
     location: 'Rampur (V), Kotapally (Mdl), Mancherial District, Telangana',
-    details: 'The engagement of Kashetti Supriya & Ayili Sanjeev.',
+    details: 'The engagement of Supriya & Sanjeev.',
     uid: `${d}-main@zetron.tech`,
   },
   u = '#4a3a2e',
@@ -1756,9 +1756,9 @@ export default function () {
                     children: 'Together with their families',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Kashetti Supriya', size: 7.2, delay: 2.5 }),
+                  (0, n.jsx)(H, { text: 'Supriya', size: 7.2, delay: 2.5 }),
                   (0, n.jsx)(X, { size: 9, delay: 3.2, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Ayili Sanjeev', size: 7.2, delay: 3.6 }),
+                  (0, n.jsx)(H, { text: 'Sanjeev', size: 7.2, delay: 3.6 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
@@ -1799,7 +1799,7 @@ export default function () {
                   }),
                   (0, n.jsx)('div', {
                     style: { marginTop: w(3.4) },
-                    children: (0, n.jsx)(PH, { src: p.couple, pos: 'center 28%', w: 62, h: 46, delay: 1.8, radius: w(2.2), inner: w(1.1) }),
+                    children: (0, n.jsx)(PH, { src: p.couple, pos: 'center 30%', w: 56, h: 54, delay: 1.8, radius: w(2.2), inner: w(1.1) }),
                   }),
                 ],
               }),
@@ -1911,8 +1911,8 @@ export default function () {
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Bride’s Parents', 'Mr. Venkataiah & Mrs. Kamala', '', 1.9],
-                    ['Groom’s Parents', 'Late Mr. Shankar & Mrs. Shashikala', '', 3.9],
+                    ['Bride’s Parents', 'Kashetti Kamala Venkataiah', '', 1.9],
+                    ['Groom’s Parents', 'Ayili Shashikala Shankar (Late)', '', 3.9],
                   ].map(([a, e, t, i], r) =>
                     (0, n.jsxs)(
                       'div',
